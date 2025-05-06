@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Windows System
+AppData/
+Local Settings/
+Cookies/
+Recent/
+SendTo/
+*.lnk
+Thumbs.db
+Desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+
+# Packages
+packages/
+node_modules/
+
+# Dependencies
+.dotnet/
+.jcache/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+*.exe
+*.dll
+*.pdb
